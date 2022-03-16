@@ -1,7 +1,7 @@
 # PEMJA: Cross Language Call Framework Based on FFI
 ## Quick Links
-* [PEMJA FAQ]()
-* [Release History]()
-* [Example]()
-* [Documentation]()
+* [PEMJA FAQ](https://github.com/alibaba/pemja/wiki/FAQ)
+* [Release History](https://github.com/alibaba/pemja/wiki/Release-History)
+* [Example](https://github.com/alibaba/pemja/wiki/Examples)
+* [Documentation](https://github.com/alibaba/pemja/wiki/Documentation)
 
