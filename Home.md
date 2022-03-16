@@ -2,6 +2,6 @@
 ## Quick Links
 * [PEMJA FAQ](https://github.com/alibaba/pemja/wiki/FAQ)
 * [Release History](https://github.com/alibaba/pemja/wiki/Release-History)
-* [Example](https://github.com/alibaba/pemja/wiki/Examples)
+* [Examples](https://github.com/alibaba/pemja/wiki/Examples)
 * [Documentation](https://github.com/alibaba/pemja/wiki/Documentation)
 
