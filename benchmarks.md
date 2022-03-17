@@ -47,3 +47,6 @@ def upper(s: str):
 |pemja (sub-interpreter)	| 9w	| 90M  | 9w    | 90M  |
 |pemja (multi-thread)	        | 9w	| 90M  | 9w    | 90M  |
 |java	| 320w	| 850M | 33w  | 850M |
+
+## Reference
+[source code ](https://github.com/HuangXingBo/pemja-benchmark)
